@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "apis1": {
+      "resourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('resourceGroupName')]/providers/Microsoft.ApiManagement/service/Examen2ndParcialapi/apis/Examen2ndParcial",
+      "type": "apis.azure"
+    },
+    "mssql1": {
+      "serviceConnectorResourceId": "/subscriptions/[parameters('subscriptionId')]/resourcegroups/[parameters('serviceConnectorResourceGroupName')]/providers/Microsoft.Web/sites/Examen2ndParcial20251108010608/providers/Microsoft.ServiceLinker/linkers/ConnectionStringsExamen2ndParcialContext_1525DA083A",
+      "secretStore": "AzureAppSettings",
+      "resourceId": "/subscriptions/[parameters('subscriptionId')]/resourcegroups/[parameters('resourceGroupName')]/providers/Microsoft.Sql/servers/examen2ndparcialdbserver/databases/Examen2ndParcial_db",
+      "type": "mssql.azure",
+      "connectionId": "ConnectionStrings:Examen2ndParcialContext",
+      "dynamicId": null
+    }
+  }
+}
